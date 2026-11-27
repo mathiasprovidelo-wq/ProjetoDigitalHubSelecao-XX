@@ -1,11 +1,60 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Projeto Digital Hub Seleção</title>
+    <link rel="stylesheet" href="assets/lib/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
 </head>
+
 <body>
-    <h1>Bem-Vindo ao Projeto Portal Digital Hub Seleção</h1>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-success sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#inicio">HUB SELEÇÃO</a>
+            <button class="navbar-toggler" type="button" data-bs-toggler="collapse" data-bs-toggler="#menu" aria-label="Abrir menu">
+                <spam class="navbar-toggler-icon"></spam>
+            </button>
+            <div id="menu" class="collapse navbar-collapse">
+                <ul>
+                    <li class="nav-item"><a class="nav-link" href="#inicio">Início</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#ingressos">Ingressos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#noticias">Notícias</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#calendario">Calendário</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#formulario">Formulário</a></li>
+                </ul>
+                <form id="formBusca" class="d-flex gap-2" role="search">
+                    <input id="campoBusca" class="form-control" placeholder="Buscar seção..." aria-label="Buscar seção">
+                    <button class="btn btn-outline-light" type="submit">Buscar</button>
+                </form>
+            </div>
+        </div>        
+    </nav>
+    
+    <header id="inicio" class="hero">
+        <div class="container">
+            <h1> Bem-Vindo ao Projeto Portal Digital Hub Seleção</h1>
+            <p>Aprendendo HTML, CSS, Bootstrap e Javascript.</p>
+        </div>
+    </header>
+    <main>
+        <section id="ingressos" class="section-pad container">
+            <h2>Ingressos</h2>
+        </section>
+        <section id="noticias" class="section-pad container">
+            <h2>Notícias</h2>
+        </section>
+        <section id="calendario" class="section-pad container">
+            <h2>Calendário</h2>
+        </section>
+        <section id="formulario" class="section-pad container">
+            <h2>Formulário</h2>
+        </section>
+    </main>
+
+    <script src="assets/lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/app.js"></script>
 </body>
+
 </html>
